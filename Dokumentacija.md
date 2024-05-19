@@ -34,7 +34,7 @@ Pagrindinės įgyvendintos užduotys:
 * Žaidimas paviešintas internetinėje tinklo svetainėje
 * t.t.
 
-Pilną ir išsamų techninių užduočių sąrašą (backlog) galite rasti [čia](https://link.com). 
+Pilną ir išsamų techninių užduočių sąrašą (backlog) galite rasti [čia](https://github.com/Eimst/BattleShips/wiki/Backlog). 
 
 
 
