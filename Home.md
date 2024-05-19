@@ -23,7 +23,18 @@
 ## Techninis aprašymas
 Žaidimas yra sukurtas naudojantis žaidimų kūrimo varikliu „Unity“. Projekto valdymui bei užduočių pasiskirstymui buvo naudota projektų valdymo priemonė „Jira“. Komandos komunikacija buvo vykdoma platformoje „Discord“.
 
-Pagrindinis projekto techninis reikalavimas - sukurti pilnai veikiantį 2D žaidimą, kuriame žaidėjas galėtų išdėstyti laivus lauke ir varžytis su kompiuterio valdomu botu, bandydamas sušaudyti visus priešininko laivus anksčiau nei priešininkas spės sunaikinti visus žaidėjo laivus. 
+Pagrindinis projekto techninis reikalavimas - sukurti pilnai veikiantį 2D žaidimą, kuriame žaidėjas galėtų išdėstyti laivus lauke ir varžytis su kompiuterio valdomu bot'u, bandydamas sušaudyti visus priešininko laivus anksčiau nei priešininkas spės sunaikinti visus žaidėjo laivus.
+
+Pagrindinės įgyvendintos užduotys:
+* Užprogramuotas laivų statymas lauke 
+* Užprogramuota kompiuterių ėjimų sistema
+* Sukurtas žaidimo objektų dizainas
+* Sukurti žaidimo objektų garsai
+* Sukurtas specialus režimas su trimis galiomis (vertikalus / horizontalus šūvis, 3x3 ploto šūvis, sonaras)
+* Žaidimas paviešintas internetinėje tinklo svetainėje
+* t.t.
+
+Pilną ir išsamų techninių užduočių sąrašą (backlog) galite rasti [čia](https://link.com). 
 
 
 
