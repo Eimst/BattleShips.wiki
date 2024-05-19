@@ -38,3 +38,32 @@
 * SCRUM-24 | Kovos scenos animacijų aprašymas
 * SCRUM-49 | Visų žaidimo mygtukų sprite'ų sudarymas
 * SCRUM-50 | Options menu programavimas
+## Ketvirtasis sprintas
+* SCRUM-51 | Laivo norimo statomo lauko pažymėjimas
+* SCRUM-52 | Laivo draudžiamo statomo lauko indikavimas
+* SCRUM-54 | Žaidimo režimo (klasikinis, specialus) pasirinkimas
+* SCRUM-55 | Sudužusių laivų sprite'ai
+* SCRUM-53 | Likusių lauke laivų kiekio parodymas
+* SCRUM-58 | Specialaus režimo "galių" sprite'ų sukūrimas
+* SCRUM-59 | Specialaus režimo "galių" garsai
+* SCRUM-60 | Specialaus režimo "galių" pasirinkimo ikonos
+* SCRUM-61 | Specialaus režimo "galių" "šaudymo" vietos indikacija
+* SCRUM-62 | Specialaus režimo "galių" "šaudymo" vietos validavimas
+* SCRUM-63 | Specialaus režimo "galių" animacijų sūkurimas
+* SCRUM-64 | Šaudymo specialiam režimui atnaujinimas
+## Penktasis sprintas
+* SCRUM-32 | Žaidimo viešinimas tinklapyje
+* SCRUM-56 | "Galių" key bind'ų kūrimas
+* SCRUM-66 | Žaidėjo pagalbos gidas
+* SCRUM-67 | Laivų pasirinkimo scenos fono patobulinimas
+* SCRUM-68 | Specialaus režimo "galių" "cooldown" implementavimas
+* SCRUM-69 | Žaidimo aprašymo ir mygtuko sudarymas
+* SCRUM-70 | Parinkčių mygtukas kovos scenoje
+* SCRUM-71 | Laivo grąžinimas į pasirinkimo plotą, pasirinkus netinkamą vietą
+* SCRUM-73 | Sonaro animacija panaudojus sonaro galią
+* SCRUM-65 | Įdiegti sonaro galią
+* SCRUM-57 | Bot'o naujam žaidimo režimui atnaujinimas
+* SCRUM-72 | Draudžiamos vietos lauke mirksėjimas
+## Šeštasis sprintas
+* SCRUM-87 | Rezoliucijos skirtingiems įrenginiams įdiegimas
+* SCRUM-88 | "Galių" atkūrimo laiko ("cooldown") realizacija
