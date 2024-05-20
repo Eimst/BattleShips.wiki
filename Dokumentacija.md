@@ -53,7 +53,22 @@ Pilną ir išsamų techninių užduočių sąrašą (backlog) galite rasti [čia
 ### Laivų statymo testavimas
 ![image](https://github.com/Eimst/BattleShips/assets/160599276/bb708362-8c7c-4e34-81fe-1281cccf0e51)
 
+### Kovos scenos leistinų puolimo langelių testavimas 
+![image](https://github.com/Eimst/BattleShips/assets/160599276/f139e50e-88e4-4bfc-b83a-0c600999c7df)
 
+### Kovos scenos pataikymo testavimas 
+![image](https://github.com/Eimst/BattleShips/assets/160599276/759bb563-89c0-46bf-91b6-f383af768f7b)
+
+### Kovos scenos bot'o testavimas
+
+
+### Kovos scenos specialaus režimo galių testavimas
+![image](https://github.com/Eimst/BattleShips/assets/160599276/648c84d2-bddb-4f39-9372-bad87852dac9)
+
+### Laimėjimo scenos testavimas
+![image](https://github.com/Eimst/BattleShips/assets/160599276/8a44d389-6581-4359-931c-39308bfbde88)
+
+### Pralaimėjimo scenos testavimas
 
 
 ## Naudotojo dokumentacija
