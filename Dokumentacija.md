@@ -79,6 +79,8 @@ Pilną ir išsamų techninių užduočių sąrašą (backlog) galite rasti [čia
 
 ## Naudotojo dokumentacija
 
+Pasiekiame žaidimą šioje interneto tinklo svetainėje: [https://n1k1ta28.itch.io/battleships](https://n1k1ta28.itch.io/battleships).
+
 Atidarius žaidimą matoma menu scena su trimis mygtukais.
 ![menu](https://github.com/Eimst/BattleShips/assets/160599276/465a45a4-ef16-4c0e-943f-63f4904f85cc)
 
