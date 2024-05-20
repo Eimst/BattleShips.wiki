@@ -40,6 +40,22 @@ Pilną ir išsamų techninių užduočių sąrašą (backlog) galite rasti [čia
 
 ## Testavimas
 
+### Menu scenos testavimas 
+![image](https://github.com/Eimst/BattleShips/assets/160599276/f4e2730e-8134-42d4-905a-54cdad4eda2e)
+
+### Menu scenos nustatymų testavimas 
+![image](https://github.com/Eimst/BattleShips/assets/160599276/aefd14b2-72b9-460a-a8a8-f77ff24890a1)
+
+### Pasirinkimo scenos testavimas 
+![image](https://github.com/Eimst/BattleShips/assets/160599276/0f8bc529-f41c-4707-82b1-82e70891ad26)
+![image](https://github.com/Eimst/BattleShips/assets/160599276/4e9f286c-04c9-4961-a4a4-fb07ffb7d652)
+
+### Laivų statymo testavimas
+![image](https://github.com/Eimst/BattleShips/assets/160599276/bb708362-8c7c-4e34-81fe-1281cccf0e51)
+
+
+
+
 ## Naudotojo dokumentacija
 
 
