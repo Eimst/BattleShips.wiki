@@ -62,7 +62,10 @@ Pilną ir išsamų techninių užduočių sąrašą (backlog) galite rasti [čia
 ![image](https://github.com/Eimst/BattleShips/assets/160599276/759bb563-89c0-46bf-91b6-f383af768f7b)
 
 ### Kovos scenos bot'o testavimas
-
+![image](https://github.com/Eimst/BattleShips/assets/160599276/96284f3b-72b5-4147-bb96-4fbb2d5ca8cf)
+![image](https://github.com/Eimst/BattleShips/assets/160599276/0d74fc01-e486-461f-a200-e63895c30f7a)
+![image](https://github.com/Eimst/BattleShips/assets/160599276/91909a38-0c0a-42f8-bdf8-992b1879d8a1)
+![image](https://github.com/Eimst/BattleShips/assets/160599276/697d435f-29eb-404a-b6a5-eb62df63886c)
 
 ### Kovos scenos specialaus režimo galių testavimas
 ![image](https://github.com/Eimst/BattleShips/assets/160599276/648c84d2-bddb-4f39-9372-bad87852dac9)
@@ -71,6 +74,7 @@ Pilną ir išsamų techninių užduočių sąrašą (backlog) galite rasti [čia
 ![image](https://github.com/Eimst/BattleShips/assets/160599276/8a44d389-6581-4359-931c-39308bfbde88)
 
 ### Pralaimėjimo scenos testavimas
+![image](https://github.com/Eimst/BattleShips/assets/160599276/4549af6f-3401-4758-b3ff-12b26e2d169a)
 
 
 ## Naudotojo dokumentacija
