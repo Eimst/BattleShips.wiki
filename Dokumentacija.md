@@ -37,6 +37,8 @@ Pagrindinės įgyvendintos užduotys:
 Pilną ir išsamų techninių užduočių sąrašą (backlog) galite rasti [čia](https://github.com/Eimst/BattleShips/wiki/Backlog). 
 
 ## Architektūra
+![ClassDiagram1](https://github.com/Eimst/BattleShips/assets/160599276/a527d15c-db63-4e69-ba29-b097973e710c)
+
 
 ## Testavimas
 
